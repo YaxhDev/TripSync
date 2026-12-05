@@ -1,0 +1,26 @@
+# Backend build files
+target/
+*.class
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Include dummy environment configuration
+!.env
+
+# Exclude uploaded test documents
+TripSync/uploads/
